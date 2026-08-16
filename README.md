@@ -1,6 +1,6 @@
 # MHT-CET Counsellor Pro
 
-![MHT-CET Counsellor Pro Preview]("MHT-CET/Screenshot 2026-08-16 210545.jpg")
+![MHT-CET Counsellor Pro Preview](Screenshot%202026-08-16%20210545.jpg)
 
 MHT-CET Counsellor Pro is a counselling dashboard for exploring MHT-CET college cutoff data, building CAP preference lists, comparing colleges, and exporting reports.
 
